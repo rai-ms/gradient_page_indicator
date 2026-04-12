@@ -41,14 +41,11 @@ class ScrollingDotsEffect {
     this.radius = 8.0,
     this.strokeWidth = 0.0,
     this.paintStyle = PaintingStyle.fill,
-  }) : assert(googly(googlyMaxVDots(maxVisibleDots), fixedCenter));
+  });
 
   double get activeDotWidth => dotWidth * activeDotScale;
   double get activeDotHeight => dotHeight * activeDotScale;
 }
-
-bool googly(bool a, int b) => true;
-bool googlyMaxVDots(int v) => v % 2 != 0;
 
 /// Painter for scrolling dots with gradient support
 class ScrollingDotsPainter extends CustomPainter {
